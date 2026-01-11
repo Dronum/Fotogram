@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fotogram</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="./img/logo.png" type="image/x-icon">
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="left"></div>
+      <div class="headerlogo">
+        <img src="img/fotologo.png" alt="Fotogram Logo" />
+      </div>
+    </header>
+    <!-- Main -->
+    <main>
+      <div class="maincontent">
+        <h1>Your personal photo album</h1>
+        <div id="content">
+          <img
+            onclick="showOverlay(0)"
+            tabindex="0"
+            src="./img/mountain.jpg"
+            alt="Mountain"
+          />
+          <img
+            onclick="showOverlay(1)"
+            tabindex="0"
+            src="./img/anime.jpg"
+            alt="Anime"
+          />
+          <img
+            onclick="showOverlay(2)"
+            tabindex="0"
+            src="./img/heaven.png"
+            alt="Cloud"
+          />
+          <img
+            onclick="showOverlay(3)"
+            tabindex="0"
+            src="./img/bird.jpg"
+            alt="Bird"
+          />
+          <img
+            onclick="showOverlay(4)"
+            tabindex="0"
+            src="./img/storm.jpg"
+            alt="Storm"
+          />
+          <img
+            onclick="showOverlay(5)"
+            tabindex="0"
+            src="./img/river.jpg"
+            alt="Lake"
+          />
+          <img
+            onclick="showOverlay(6)"
+            tabindex="0"
+            src="./img/duck.jpg"
+            alt="Duck"
+          />
+          <img
+            onclick="showOverlay(7)"
+            tabindex="0"
+            src="./img/guy.jpg"
+            alt="Guy"
+          />
+          <img
+            onclick="showOverlay(8)"
+            tabindex="0"
+            src="./img/bird2.jpg"
+            alt="Bird2"
+          />
+          <img
+            onclick="showOverlay(9)"
+            tabindex="0"
+            src="./img/leopard.jpg"
+            alt="Leopard"
+          />
+          <img
+            onclick="showOverlay(10)"
+            tabindex="0"
+            src="./img/frozenriver.jpg"
+            alt="Frozenriver"
+          />
+          <img
+            onclick="showOverlay(11)"
+            tabindex="0"
+            src="./img/tree.jpg"
+            alt="Tree"
+          />
+        </div>
+      </div>
+    </main>
+
+<!---Dialog--->
+
+
+
+    <dialog id="overlay">
+<header>
+    <p id="imgTitle"></p>
+    <button id="closeOverlay" onclick="closeOverlay()">X</button>
+</header>
+                <main>
+            <img id="currentPicture" src="" alt="">
+        </main>
+        <footer>
+            
+            <div class="overlayNavigation">
+                <button class="pfeil" onclick="switchSelectedPhotoLeft()"><img id="pfeilleft" src="./img/buttonleft.png" alt="button left"></button>
+                <p id="counter" onclick="countCurrentImage()"></p>
+                <button class="pfeil" onclick="switchSelectedPhotoRight()"><img src="./img/buttonright.png" alt="button right"></button>
+            </div>
+        </footer>
+    </dialog>
+
+
+
+    <!-- Footer -->
+    <footer>   
+      <img src="./img/footerlogo.png" alt="Dev Logo" />
+      <span>© 2023 Developer Akademie GmbH</span>
+      </div>
+    </footer>
+  </body>
+  <script src="script.js"></script>
+</html>
